@@ -55,7 +55,7 @@ will live in `docs/THREAT_MODEL.md` and is written before the first line of feat
 ## Non-goals
 
 - Not a general SDK manager (no Maven, Gradle, Node, etc.). Java only.
-- No GUI, no plugin system, no auto-update of the binary itself.
+- No GUI, desktop widgets (for example Rainmeter skins), plugin system or auto-update of the binary itself.
 - No telemetry or network calls beyond the configured JDK sources.
 - Not a replacement for an enterprise artifact repository. It integrates with one.
 - Not maintaining support for end-of-life platforms (for example Windows 386) unless there is a reason.
